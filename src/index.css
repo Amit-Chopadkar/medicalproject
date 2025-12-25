@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 180 20% 99%;
+    --foreground: 200 25% 15%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 200 25% 15%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 25% 15%;
+    
+    --primary: 174 62% 47%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 180 15% 95%;
+    --secondary-foreground: 200 25% 25%;
+    
+    --muted: 180 10% 96%;
+    --muted-foreground: 200 15% 45%;
+    
+    --accent: 174 50% 92%;
+    --accent-foreground: 174 62% 30%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 180 15% 90%;
+    --input: 180 15% 90%;
+    --ring: 174 62% 47%;
+    
+    --radius: 1rem;
+    
+    /* Medical theme colors */
+    --medical-teal: 174 62% 47%;
+    --medical-teal-light: 174 50% 92%;
+    --medical-cyan: 187 70% 45%;
+    --medical-success: 152 60% 45%;
+    --medical-warning: 38 92% 50%;
+    --medical-info: 205 80% 55%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(174 62% 47%), hsl(187 70% 45%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(180 20% 98%));
+    
+    /* Shadows */
+    --shadow-soft: 0 2px 8px -2px hsl(200 25% 15% / 0.08);
+    --shadow-card: 0 4px 16px -4px hsl(200 25% 15% / 0.1);
+    --shadow-elevated: 0 8px 32px -8px hsl(200 25% 15% / 0.15);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 200 25% 10%;
+    --foreground: 180 20% 98%;
+    
+    --card: 200 20% 14%;
+    --card-foreground: 180 20% 98%;
+    
+    --popover: 200 20% 14%;
+    --popover-foreground: 180 20% 98%;
+    
+    --primary: 174 62% 50%;
+    --primary-foreground: 200 25% 10%;
+    
+    --secondary: 200 15% 20%;
+    --secondary-foreground: 180 20% 90%;
+    
+    --muted: 200 15% 18%;
+    --muted-foreground: 180 10% 60%;
+    
+    --accent: 174 40% 20%;
+    --accent-foreground: 174 62% 70%;
+    
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 200 15% 20%;
+    --input: 200 15% 20%;
+    --ring: 174 62% 50%;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  
+  .safe-area-top {
+    padding-top: env(safe-area-inset-top, 20px);
+  }
+  
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 20px);
+  }
+}
